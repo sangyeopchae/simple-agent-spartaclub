@@ -21,7 +21,7 @@ export function Input({
   return (
     <textarea
       className="mb-12 w-full bg-transparent outline-none resize-none min-h-12 placeholder:text-zinc-400"
-      placeholder="Send a message"
+      placeholder="메시지를 입력하세요"
       value={input}
       autoFocus
       onChange={(event) => {

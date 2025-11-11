@@ -284,20 +284,20 @@ export function AgentChat() {
         <div className="flex flex-col gap-4 w-full">
           <div className="flex flex-col gap-0.5 sm:text-2xl text-xl w-full">
             <div className="flex flex-row gap-2 items-center">
-              <div>Claude Agent Template</div>
+              <div className="font-bold text-sparta-red">스파르타클럽 강의 검색</div>
             </div>
             <div className="dark:text-zinc-500 text-zinc-400">
-              AI Agent powered by Claude Agent SDK with custom MCP tools
+              AI가 도와주는 나에게 딱 맞는 강의 찾기
             </div>
             <div className="dark:text-zinc-600 text-zinc-500 text-sm mt-2">
-              Multi-turn agentic workflows · Custom tool integration · Real-time streaming
+              무료 강의부터 국비 지원까지 · 48개 강의 실시간 검색
             </div>
           </div>
 
-          {/* Example prompts */}
+          {/* Quick action buttons */}
           <div className="flex flex-col gap-3 w-full">
             <div className="text-sm dark:text-zinc-400 text-zinc-600 font-medium">
-              Try these examples
+              인기 강의 찾기
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               <button

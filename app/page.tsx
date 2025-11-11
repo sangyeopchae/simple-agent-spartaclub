@@ -2,8 +2,8 @@ import { AgentChat } from "@/components/agent-chat";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Claude Agent Template",
-  description: "AI Agent powered by Claude Agent SDK with custom MCP tools",
+  title: "스파르타클럽 강의 검색",
+  description: "AI로 찾는 나에게 딱 맞는 스파르타클럽 강의",
 };
 
 export default function Home() {

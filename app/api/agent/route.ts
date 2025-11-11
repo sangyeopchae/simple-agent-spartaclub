@@ -31,7 +31,7 @@ export async function POST(request: NextRequest) {
                   model: "claude-haiku-4-5",
                   maxTurns: 10,
                   tools: ["Read", "Write", "Bash", "Grep", "Glob", "WebSearch"],
-                  customTools: ["hello-world"]
+                  customTools: ["hello-world", "search-courses"]
                 },
                 timestamp: new Date().toISOString(),
               })}\n\n`
@@ -62,6 +62,12 @@ Currently available custom tools:
   - Returns a greeting in the specified language (en, ko, es, fr)
   - Example: "Say hello to Alice in Korean"
 
+- **search-courses**: Search Sparta Coding Club courses database
+  - Parameters: query (text search), category, is_free, is_government_supported, limit
+  - Returns: Course details with title, description, price, URL, category
+  - Example: "Find free AI courses" or "Search for government-supported courses"
+  - Categories: AI ∙ GPT, 개발, 기타, 취업 ∙ 자격증, 데이터, 디자인
+
 # How to Use This Template
 
 This is a template project for building AI agents with custom capabilities. You can:
@@ -84,6 +90,7 @@ This is a template project for building AI agents with custom capabilities. You 
               "Glob",
               "WebSearch",
               "mcp__0__hello-world", // Auto-approve custom hello-world tool
+              "mcp__0__search-courses", // Auto-approve course search tool
             ],
             maxTurns: 10,
             includePartialMessages: true, // Enable token-by-token streaming

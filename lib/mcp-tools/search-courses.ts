@@ -44,6 +44,7 @@ export const searchCoursesTool = tool(
   async ({ query, category, is_free, is_government_supported, limit = 10 }) => {
     try {
       // Build the where clause dynamically
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const where: any = {};
 
       // Text search across title and description

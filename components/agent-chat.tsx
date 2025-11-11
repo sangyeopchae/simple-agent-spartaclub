@@ -294,57 +294,57 @@ export function AgentChat() {
             </div>
           </div>
 
-          {/* Example prompts */}
+          {/* Quick action buttons */}
           <div className="flex flex-col gap-3 w-full">
             <div className="text-sm dark:text-zinc-400 text-zinc-600 font-medium">
-              Try these examples
+              인기 강의 찾기
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               <button
-                onClick={() => sendMessage("Say hello to Alice in Korean")}
+                onClick={() => sendMessage("스파르타코딩클럽의 무료 강의를 찾아줘")}
                 className="text-left p-4 rounded-lg border dark:border-zinc-700 border-zinc-200 dark:bg-zinc-800/50 bg-zinc-50 hover:dark:bg-zinc-800 hover:bg-zinc-100 transition-colors"
               >
                 <div className="text-sm font-medium dark:text-zinc-200 text-zinc-800">
-                  Hello World Tool
+                  💰 무료로 시작하는 강의
                 </div>
                 <div className="text-xs dark:text-zinc-500 text-zinc-600 mt-1">
-                  Test the example MCP tool with multilingual greetings
+                  무료로 시작할 수 있는 강의 추천
                 </div>
               </button>
 
               <button
-                onClick={() => sendMessage("Read the README.md file and summarize what this template does")}
+                onClick={() => sendMessage("AI와 GPT 관련 강의를 추천해줘")}
                 className="text-left p-4 rounded-lg border dark:border-zinc-700 border-zinc-200 dark:bg-zinc-800/50 bg-zinc-50 hover:dark:bg-zinc-800 hover:bg-zinc-100 transition-colors"
               >
                 <div className="text-sm font-medium dark:text-zinc-200 text-zinc-800">
-                  File Operations
+                  🤖 AI·GPT 강의
                 </div>
                 <div className="text-xs dark:text-zinc-500 text-zinc-600 mt-1">
-                  Use built-in Read tool to access files
+                  최신 AI 기술을 배울 수 있는 강의
                 </div>
               </button>
 
               <button
-                onClick={() => sendMessage("Search for 'tool' in the codebase and show me where custom tools are defined")}
+                onClick={() => sendMessage("국비 지원되는 강의를 찾아줘")}
                 className="text-left p-4 rounded-lg border dark:border-zinc-700 border-zinc-200 dark:bg-zinc-800/50 bg-zinc-50 hover:dark:bg-zinc-800 hover:bg-zinc-100 transition-colors"
               >
                 <div className="text-sm font-medium dark:text-zinc-200 text-zinc-800">
-                  Code Search
+                  🎓 국비지원 강의
                 </div>
                 <div className="text-xs dark:text-zinc-500 text-zinc-600 mt-1">
-                  Use Grep tool to search through code
+                  정부 지원으로 무료로 들을 수 있는 강의
                 </div>
               </button>
 
               <button
-                onClick={() => sendMessage("What custom tools are available?")}
+                onClick={() => sendMessage("취업이나 이직 준비에 도움이 되는 강의 추천해줘")}
                 className="text-left p-4 rounded-lg border dark:border-zinc-700 border-zinc-200 dark:bg-zinc-800/50 bg-zinc-50 hover:dark:bg-zinc-800 hover:bg-zinc-100 transition-colors"
               >
                 <div className="text-sm font-medium dark:text-zinc-200 text-zinc-800">
-                  Agent Capabilities
+                  💼 취업·이직 준비
                 </div>
                 <div className="text-xs dark:text-zinc-500 text-zinc-600 mt-1">
-                  Learn about available tools and features
+                  커리어 성장을 위한 실전 강의
                 </div>
               </button>
             </div>

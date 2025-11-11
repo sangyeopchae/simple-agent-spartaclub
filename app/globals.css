@@ -5,6 +5,13 @@
 :root {
     --background: #ffffff;
     --foreground: #171717;
+
+    /* Sparta Brand Colors */
+    --sparta-red: #E8344E;
+    --sparta-navy: #1A1F2E;
+    --sparta-pink: #FF4D6D;
+    --sparta-blue: #4D9EFF;
+    --sparta-purple: #9D4DFF;
 }
 
 @media (prefers-color-scheme: dark) {
